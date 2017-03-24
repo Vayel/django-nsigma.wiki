@@ -1,4 +1,4 @@
-Ce module gère les membres de Nsigma, notamment les inscriptions.
+Ce module gère les membres de Nsigma, notamment les inscriptions. Il sera principalement utilisé par le Secrétaire Général et le Vice-Président.
 
 ## Member
 
