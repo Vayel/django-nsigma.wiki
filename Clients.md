@@ -1,4 +1,4 @@
-Ce module permet de gérer les clients de Nsigma. Il sera principalement utilisé par la Prospection et le DC.
+Ce module permet de gérer les clients de Nsigma. Il sera principalement utilisé par la Prospection et le Directeur Commercial.
 
 ## Company
 
